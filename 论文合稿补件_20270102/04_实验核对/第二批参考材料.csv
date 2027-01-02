@@ -1,0 +1,11 @@
+﻿任务,用途,图片代号,正式样本,父组件,子项数,原功能边
+J,版,版,09_045,,,
+J,主,主图,12_124,cmp_main_map_mask_mask_01,0,rel_002 cmp_legend_04 legend_of cmp_main_map_mask_mask_01
+J,主,主例,12_124,cmp_legend_04,18,rel_002 cmp_legend_04 legend_of cmp_main_map_mask_mask_01
+J,辅,辅图,01_18,cmp_image_01,0,rel_003 cmp_body_text_07 explains cmp_image_01
+J,辅,辅解,01_18,cmp_body_text_07,1,rel_003 cmp_body_text_07 explains cmp_image_01
+H,版,版,01_0,,,
+H,主,主图,04_108,cmp_main_map_mask_mask_01,0,rel_003 cmp_legend_02 legend_of cmp_main_map_mask_mask_01
+H,主,主例,04_108,cmp_legend_02,27,rel_003 cmp_legend_02 legend_of cmp_main_map_mask_mask_01
+H,辅,辅图,06_142,cmp_chart_05,1,rel_001 cmp_legend_04 legend_of cmp_chart_05
+H,辅,辅解,06_142,cmp_legend_04,8,rel_001 cmp_legend_04 legend_of cmp_chart_05
